@@ -5,7 +5,7 @@ Tags: blog, e-commerce, education
 Requires at least: 6.0
 Tested up to: 6.5
 Requires PHP: 7.4
-Stable tag: 1.3.0
+Stable tag: 1.3.1
 License: GPLv3
 Licence URI: https://www.gnu.org/licenses/gpl-3.0.en.html
 
@@ -16,6 +16,9 @@ Minimal LSX Theme is the child theme of LSX Theme. The theme should only work wi
 
 
 == Changelog ==
+
+= 1.3.1 =
+* Maintenance: fix and harden the GitHub Actions workflows (PHP syntax, cancel, stale).
 
 = 1.0.0 =
 * Initial release

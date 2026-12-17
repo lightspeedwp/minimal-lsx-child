@@ -6,14 +6,14 @@ on:
   pull_request:
     branches: [ master ]
 
+permissions:
+  contents: read
+
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
     - name: Checkout code
-      uses: actions/checkout@master
+      uses: actions/checkout@v7
     - name: Checking PHP syntax error
-      uses: overtrue/phplint@master
-      with:
-        path: .
-        options: --exclude=*.log
+      run: find . -type f -name '*.php' -not -path './vendor/*' -print0 | xargs -0 -r -n1 php -l
